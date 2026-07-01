@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6g0003/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大般涅槃經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T12/T12n0375.xml
+    old_id: T12n0375
+hash: sha256:53542021b0a5050ebbb826481e763f761b85d019f32548953108510bd389caf3
